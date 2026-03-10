@@ -1,0 +1,63 @@
+-----------------------------
+      SOFTWARE SUMMARY       
+-----------------------------
+
+HOSTNAME:robuntu.local
+DATE:Tue Mar 10 10:25:52 PM CET 2026
+
+********** OS INFORMATION **********
+NAME=Ubuntu
+VERSION="24.04.3 LTS (Noble Numbat)"
+
+********** SYSTEM INFORMATION **********
+KERNEL VERSION=6.14.0-27-generic
+System Architecture : x86_64
+Desktop : ubuntu
+
+********** INSTALLED PROGRAMMES **********
+Number of installed packages : 1520
+Manual installed programmes :
+binutils,bsdutils code,dash diffutils,efibootmgr findutils,grep grub-efi-amd64,grub-efi-amd64-signed gzip,hostname ibus-table-cangjie-big,ibus-table-cangjie3 ibus-table-cangjie5,init language-pack-en,language-pack-en-base language-pack-gnome-en,language-pack-gnome-en-base libchewing3,libchewing3-data libm17n-0,libmarisa0 libopencc-data,libopencc1.1 libotf1,libpinyin-data libpinyin15,linux-generic-hwe-24.04 login,m17n-db mailutils,nasm ncurses-base,ncurses-bin net-tools,python3-netifaces shim-signed,ubuntu-desktop-minimal ubuntu-minimal,ubuntu-standard ubuntu-wallpapers,wget wpasupplicant
+
+********** USER INFORMATION **********
+Current user: roka
+Logged-in users:
+roka     seat0        2026-03-10 14:29 (login screen)
+roka     tty2         2026-03-10 14:29 (tty2)
+roka     pts/11       2026-03-10 16:27
+Number of All system users: 50
+
+********** SERVECIES AND PROCESSES **********
+   ---- Services ----
+Number of Active Services : 40
+Top 5 Services : 
+  accounts-daemon.service       loaded active running Accounts Service
+  avahi-daemon.service          loaded active running Avahi mDNS/DNS-SD Stack
+  bluetooth.service             loaded active running Bluetooth service
+  colord.service                loaded active running Manage, Install and Generate Color Profiles
+  cron.service                  loaded active running Regular background program processing daemon
+
+   ---- Processes ----
+Number of Processes : 352
+Top 5 Processes :
+root           1  0.0  0.1  23392 13776 ?        Ss   14:28   0:04 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    14:28   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    14:28   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   14:28   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   14:28   0:00 [kworker/R-sync_wq]
+
+********** OPEN PORT **********
+Netid State  Recv-Q Send-Q                    Local Address:Port  Peer Address:PortProcess
+udp   UNCONN 0      0                            127.0.0.54:53         0.0.0.0:*          
+udp   UNCONN 0      0                         127.0.0.53%lo:53         0.0.0.0:*          
+udp   UNCONN 0      0                               0.0.0.0:5353       0.0.0.0:*          
+udp   UNCONN 0      0                               0.0.0.0:34370      0.0.0.0:*          
+udp   UNCONN 0      0      [fe80::785b:cb5e:e0f4:98b1]%wlo1:546           [::]:*          
+udp   UNCONN 0      0                                  [::]:5353          [::]:*          
+udp   UNCONN 0      0                                  [::]:51509         [::]:*          
+tcp   LISTEN 0      100                             0.0.0.0:25         0.0.0.0:*          
+tcp   LISTEN 0      4096                          127.0.0.1:631        0.0.0.0:*          
+tcp   LISTEN 0      4096                         127.0.0.54:53         0.0.0.0:*          
+tcp   LISTEN 0      4096                      127.0.0.53%lo:53         0.0.0.0:*          
+tcp   LISTEN 0      100                                [::]:25            [::]:*          
+tcp   LISTEN 0      4096                              [::1]:631           [::]:*          
